@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171b17">
+    <meta name="description" content="Explore Duncher India's residential plot vision in Ayodhya. Compare sample plot sizes and indicative prices, then enquire directly.">
+    <meta property="og:title" content="Duncher India | Your Address in Ayodhya">
+    <meta property="og:description" content="A cinematic introduction to residential plots in Ayodhya by Duncher India.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Duncher India | Residential Plots in Ayodhya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Duncher India home"><span class="brand-mark">D</span><span class="brand-name">DUNCHER<small>INDIA</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#vision">Our vision</a><a href="#plots">Plots</a><a href="#community">Community</a><a class="nav-cta" href="#enquiry">Enquire <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Ayodhya introduction">
+        <div class="hero-image" aria-hidden="true"><video id="hero-video" class="hero-video" poster="assets/ayodhya-night-temple.png" autoplay muted loop playsinline preload="metadata"><source src="media/ram-mandir-motion.mp4" type="video/mp4"></video><object id="temple-motion" class="hero-motion" data="assets/ayodhya-temple-motion.svg" type="image/svg+xml" aria-label="Animated temple motion graphic"></object></div><div class="hero-shade"></div>
+        <div class="hero-content wrap">
+          <p class="eyebrow hero-in">AYODHYA, UTTAR PRADESH</p>
+          <h1 class="hero-in delay-1">A sacred city.<em>Your own address.</em></h1>
+          <div class="hero-intro hero-in delay-2"><p>Residential plots in Ayodhya, thoughtfully envisioned for the home you dream of and the generations that follow.</p><a class="button button-gold" href="#plots">Explore plots <span>↓</span></a></div>
+          <div class="hero-caption hero-in delay-3"><span><button class="motion-toggle" type="button" aria-label="Pause background film" aria-pressed="false">||</button><button class="sound-toggle" type="button" aria-label="Unmute background film" aria-pressed="false">×</button><span id="motion-label">RAM MANDIR &nbsp;·&nbsp; A CINEMATIC GLIMPSE</span></span><span>26.8° N &nbsp;·&nbsp; 82.2° E</span></div>
+        </div>
+        <a class="scroll-cue" href="#overview" aria-label="Scroll to project overview">↓</a>
+      </section>
+
+      <section id="overview" class="overview"><div class="wrap overview-grid"><div><span>The destination</span><strong>Ayodhya, Uttar Pradesh</strong></div><div><span>The offering</span><strong>Residential plots only</strong></div><div><span>Plot options</span><strong>1,200 – 1,800 sq ft</strong></div></div></section>
+
+      <section id="vision" class="vision section wrap"><div class="vision-label reveal"><span class="eyebrow">THE VISION</span><div class="seal" aria-hidden="true">D</div></div><div class="vision-copy"><h2 class="reveal">Some places are visited.<em>Ayodhya is returned to.</em></h2><div class="vision-text reveal"><p>A home here is more than walls and a roof. It is the promise of mornings steeped in prayer, evenings with family, and a lasting connection to a city of profound meaning.</p><p>Duncher India presents a simple vision: well-defined residential plots, space to breathe, and the freedom to build at your own pace in Ayodhya.</p></div></div></section>
+
+      <section id="plots" class="plots-section section"><div class="wrap"><div class="section-heading reveal"><div><span class="eyebrow">CHOOSE YOUR SPACE</span><h2>A plot for every plan.</h2></div><p>Three practical sizes. One sample rate of ₹1,500 per sq ft. Final pricing and availability require verification.</p></div><div class="plot-grid">
+        <article class="plot-card reveal" data-plot="1200"><div class="plot-top"><span>01</span><span class="plot-icon">⌖</span></div><h3>Founder's Plot</h3><p>A considered start, with room to make the space your own.</p><div class="plot-spec"><div><small>AREA</small><strong>1,200 <i>sq ft</i></strong></div><div><small>DIMENSIONS</small><strong>30 × 40 <i>ft</i></strong></div></div><div class="plot-price"><div><small>SAMPLE PRICE*</small><strong>₹18 lakh</strong></div><button class="select-plot" data-name="Founder's Plot" aria-label="Enquire about Founder's Plot">↗</button></div></article>
+        <article class="plot-card selected reveal" data-plot="1500"><div class="plot-top"><span>02</span><span class="plot-icon">⌖</span></div><h3>Family Plot</h3><p>Generous proportions for a home designed around family.</p><div class="plot-spec"><div><small>AREA</small><strong>1,500 <i>sq ft</i></strong></div><div><small>DIMENSIONS</small><strong>30 × 50 <i>ft</i></strong></div></div><div class="plot-price"><div><small>SAMPLE PRICE*</small><strong>₹22.5 lakh</strong></div><button class="select-plot" data-name="Family Plot" aria-label="Enquire about Family Plot">↗</button></div></article>
+        <article class="plot-card reveal" data-plot="1800"><div class="plot-top"><span>03</span><span class="plot-icon">⌖</span></div><h3>Legacy Plot</h3><p>Open space to plan for today and the generations ahead.</p><div class="plot-spec"><div><small>AREA</small><strong>1,800 <i>sq ft</i></strong></div><div><small>DIMENSIONS</small><strong>36 × 50 <i>ft</i></strong></div></div><div class="plot-price"><div><small>SAMPLE PRICE*</small><strong>₹27 lakh</strong></div><button class="select-plot" data-name="Legacy Plot" aria-label="Enquire about Legacy Plot">↗</button></div></article>
+      </div><p class="fine-print">*Illustrative sizes and prices are placeholders, not live inventory or a final offer.</p></div></section>
+
+      <section id="community" class="community section wrap"><div class="community-image reveal"><img src="assets/ayodhya-night-temple.png" alt="Illustrative night view of a temple in Ayodhya" loading="lazy"><span>ILLUSTRATIVE IMAGERY</span></div><div class="community-heading reveal"><span class="eyebrow">THE COMMUNITY VISION</span><h2>Room to grow.<em>Space to belong.</em></h2></div><div class="features reveal"><article><span>♧</span><h3>Green avenues</h3><p>Tree-lined streets and landscaped breathing spaces.</p></article><article><span>⌖</span><h3>Defined plots</h3><p>Clearly envisioned boundaries for confident planning.</p></article><article><span>☼</span><h3>Open outlook</h3><p>A low-rise setting shaped around light and openness.</p></article></div></section>
+
+      <section id="enquiry" class="enquiry section"><div class="wrap enquiry-grid"><div class="enquiry-copy reveal"><span class="eyebrow">BEGIN YOUR AYODHYA STORY</span><h2>Your plot.<em>Your legacy.</em></h2><p>Choose a plot size and leave your details. Our team can follow up with verified pricing, availability, and site visit information.</p><div class="destination"><span>⌖</span><div><small>DESTINATION</small><strong>Ayodhya, Uttar Pradesh</strong></div></div></div><form id="enquiry-form" class="enquiry-form reveal"><h3>Request plot details</h3><p>Takes less than a minute.</p><label>Your name<input name="name" autocomplete="name" required placeholder="Full name"></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="+91"></label><label>Interested in<select id="plot-choice" name="plot"><option>Family Plot — 1,500 sq ft</option><option>Founder's Plot — 1,200 sq ft</option><option>Legacy Plot — 1,800 sq ft</option></select></label><button class="button button-dark" type="submit">Prepare enquiry <span>↗</span></button><p class="form-note">This preview does not transmit your details. Connect a form service before publishing.</p><div id="form-result" class="form-result" role="status" aria-live="polite"></div></form></div></section>
+
+      <section class="faq section wrap"><div class="faq-title reveal"><span class="eyebrow">GOOD TO KNOW</span><h2>Before you decide.</h2></div><div class="faq-list reveal"><details><summary>Are the displayed prices final?<span>+</span></summary><p>No. The sizes and prices on this preview are illustrative placeholders. Replace them with verified project inventory and commercial terms before publishing.</p></details><details><summary>How do I arrange a site visit?<span>+</span></summary><p>Submit an enquiry with your preferred plot size. The sales team can confirm the exact project location and arrange a visit.</p></details><details><summary>What documents should I verify?<span>+</span></summary><p>Before any payment, independently verify title documents, land-use permissions, layout approvals, registration details, applicable RERA status, and the complete sale agreement.</p></details></div></section>
+    </main>
+
+    <footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">D</span><span class="brand-name">DUNCHER<small>INDIA</small></span></a><nav aria-label="Footer navigation"><a href="#vision">Vision</a><a href="#plots">Plots</a><a href="#community">Community</a><a href="#enquiry">Enquire ↗</a></nav></div><div class="footer-note"><p>© 2026 Duncher India. Website preview. Plot dimensions, prices, community features, and contact details are illustrative until verified. Temple imagery is atmospheric and does not imply affiliation with any temple trust or authority.</p><p>Buyers should conduct independent legal and regulatory due diligence before making any payment.</p></div></div></footer>
+  </body>
+</html>
