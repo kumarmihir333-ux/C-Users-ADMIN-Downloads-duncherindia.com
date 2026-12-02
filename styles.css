@@ -15,3 +15,43 @@
 .hero.video-ready .hero-motion{opacity:0}
 .sound-toggle{display:inline-grid;place-items:center;width:24px;height:24px;margin-right:9px;border:1px solid #ffffff80;border-radius:50%;background:#ffffff12;color:white;font-size:13px;vertical-align:middle}
 .sound-toggle:hover{background:#ffffff30}
+/* Inquiry form consent and spam-trap fields */
+.enquiry-form label.consent{display:flex;align-items:flex-start;gap:10px;margin-top:16px;font-size:10px;font-weight:500;letter-spacing:0;line-height:1.5}
+.enquiry-form .consent input{width:16px;height:16px;flex:0 0 16px;margin:1px 0 0;accent-color:var(--green)}
+.enquiry-form .hp-field{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.enquiry-form button:disabled{cursor:wait;opacity:.7}
+.form-result:empty{display:none}
+.form-result{padding:10px 12px;background:#254a3b0e;line-height:1.6}
+.site-background{position:fixed;inset:0;z-index:0;overflow:hidden;background:#172127;pointer-events:none}
+.site-background::after{content:"";position:absolute;z-index:2;inset:0;background:rgba(12,17,18,.3)}
+.site-video,.site-motion{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;transition:opacity .7s ease}
+.site-video{z-index:1;opacity:0}
+.site-motion{z-index:0;opacity:1;pointer-events:none}
+.video-ready .site-video{opacity:1}
+.video-ready .site-motion{opacity:0}
+body{position:relative;isolation:isolate;background:transparent}
+.site-header{z-index:5}
+main,.footer{position:relative;z-index:1}
+.hero{background:transparent}
+.hero-image{display:none}
+.overview{background:transparent;backdrop-filter:none;border-bottom-color:#ffffff38}
+.plots-section{background:transparent;backdrop-filter:none}
+.vision.wrap,.community.wrap,.faq.wrap{width:100%;max-width:none;padding-inline:max(32px,calc((100% - 1320px)/2));backdrop-filter:blur(3px)}
+.vision.wrap,.community.wrap,.faq.wrap{background:transparent}
+.plot-card{background:transparent}
+.enquiry{background:transparent;backdrop-filter:none}
+.footer{background:transparent;backdrop-filter:none}
+.enquiry-form{background:transparent;color:#fff;border:1px solid #ffffff38}
+.enquiry-form h3,.enquiry-form label{color:#fff}
+.enquiry-form>p,.form-note{color:#e2e1db}
+.enquiry-form input,.enquiry-form select{background:#ffffff12;color:#fff;border-color:#ffffff50}
+.enquiry-form input::placeholder{color:#d4d6d0}
+.enquiry-form select option{color:#252a24}
+.faq-list,.faq-list details,.vision-text,.plot-spec,.footer-note{border-color:#ffffff38}
+.vision-text p,.community p,.section-heading>p,.faq-list details p,.fine-print,.footer-note{color:#e2e1db}
+.overview-grid>div{border-color:#ffffff38}
+.overview-grid span,.plot-spec small,.plot-price small,.destination small{color:#e2e1db}
+.overview-grid strong,.vision h2,.section-heading h2,.faq-title h2,.faq-list summary,.community-heading h2,.features h3,.plot-card h3,.plot-spec strong{color:#fff}
+@media(max-width:850px){.vision.wrap,.community.wrap,.faq.wrap{padding-inline:21px}}
+@media(max-width:560px){.vision.wrap,.community.wrap,.faq.wrap{padding-inline:19px}}
+@media(prefers-reduced-motion:reduce){.site-video,.site-motion{transition:none}}

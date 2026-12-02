@@ -16,10 +16,17 @@ function updatePlaybackControl() {
   motionToggle.setAttribute('aria-label', paused ? 'Play background film' : 'Pause background film');
   motionToggle.textContent = paused ? '>' : '||';
 }
-heroVideo.addEventListener('loadeddata', () => document.querySelector('.hero').classList.add('video-ready'));
+function showBackgroundVideo() {
+  document.body.classList.add('video-ready');
+}
+heroVideo.addEventListener('loadeddata', showBackgroundVideo);
+heroVideo.addEventListener('canplay', showBackgroundVideo);
+heroVideo.addEventListener('play', showBackgroundVideo);
 heroVideo.addEventListener('play', updatePlaybackControl);
 heroVideo.addEventListener('pause', updatePlaybackControl);
-heroVideo.addEventListener('error', () => document.querySelector('.hero').classList.remove('video-ready'));
+heroVideo.addEventListener('error', () => document.body.classList.remove('video-ready'));
+// Cached video can be ready before this deferred script runs after refresh.
+if (heroVideo.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) showBackgroundVideo();
 motionToggle.addEventListener('click', async () => {
   if (heroVideo.paused) {
     try { await heroVideo.play(); } catch { /* Keep the animated SVG fallback visible. */ }
@@ -52,11 +59,32 @@ document.querySelectorAll('.select-plot').forEach((button) => {
 });
 
 const form = document.querySelector('#enquiry-form');
-form.addEventListener('submit', (event) => {
+form.addEventListener('submit', async (event) => {
   event.preventDefault();
+  const result = document.querySelector('#form-result');
+  const submit = form.querySelector('button[type="submit"]');
   const data = new FormData(form);
-  const name = String(data.get('name') || '').trim();
-  document.querySelector('#form-result').textContent = `Thanks${name ? `, ${name}` : ''}. This preview is not connected to an enquiry service yet.`;
+  const payload = Object.fromEntries(data.entries());
+  payload.consent = data.get('consent') === 'yes';
+  result.textContent = '';
+  submit.disabled = true;
+  submit.textContent = 'Sending…';
+  try {
+    const response = await fetch('/api/inquiries', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const body = await response.json();
+    if (!response.ok || !body.ok) throw new Error(body.error || 'We could not send your enquiry. Please try again.');
+    form.reset();
+    result.textContent = body.message;
+  } catch (error) {
+    result.textContent = error instanceof Error ? error.message : 'We could not send your enquiry. Please try again.';
+  } finally {
+    submit.disabled = false;
+    submit.innerHTML = 'Send enquiry <span>↗</span>';
+  }
 });
 
 document.documentElement.classList.add('motion-ready');
